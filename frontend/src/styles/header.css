@@ -1,0 +1,40 @@
+.header{
+    display:flex;
+    align-items:center;
+    gap:18px;
+
+    padding:20px 30px;
+
+    background:white;
+
+    border-bottom:1px solid #e5e7eb;
+}
+
+.logo{
+
+    width:60px;
+    height:60px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    border-radius:50%;
+
+    background:#2563eb;
+
+    color:white;
+
+    font-size:28px;
+}
+
+.header h1{
+
+    font-size:28px;
+    color:#1f2937;
+}
+
+.header p{
+
+    color:#6b7280;
+}

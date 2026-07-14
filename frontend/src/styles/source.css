@@ -1,0 +1,29 @@
+.source-card{
+
+    background:#f9fafb;
+
+    border:1px solid #e5e7eb;
+
+    border-radius:10px;
+
+    padding:15px;
+
+    margin-bottom:15px;
+
+}
+
+.source-header{
+
+    margin-bottom:10px;
+
+}
+
+.source-card p{
+
+    font-size:14px;
+
+    color:#4b5563;
+
+    line-height:1.6;
+
+}

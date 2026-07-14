@@ -1,0 +1,45 @@
+.sidebar{
+
+    background:white;
+
+    border-radius:12px;
+
+    padding:20px;
+
+    box-shadow:0 2px 8px rgba(0,0,0,.08);
+
+}
+
+.paper{
+
+    width:100%;
+
+    margin:10px 0;
+
+    padding:12px;
+
+    text-align:left;
+
+    border:none;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+    background:#f3f4f6;
+
+}
+
+.paper:hover{
+
+    background:#dbeafe;
+
+}
+
+.active{
+
+    background:#2563eb;
+
+    color:white;
+
+}

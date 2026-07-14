@@ -1,0 +1,25 @@
+.history-item{
+
+    width:100%;
+
+    padding:12px;
+
+    margin:8px 0;
+
+    border:none;
+
+    cursor:pointer;
+
+    text-align:left;
+
+    border-radius:8px;
+
+    background:#f3f4f6;
+
+}
+
+.history-item:hover{
+
+    background:#dbeafe;
+
+}
